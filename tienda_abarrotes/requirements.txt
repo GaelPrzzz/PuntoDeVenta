@@ -1,0 +1,5 @@
+customtkinter>=5.2.0
+Pillow>=9.0.0
+qrcode>=7.4
+python-barcode>=0.14
+pyserial>=3.5
